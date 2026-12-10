@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Method | Followed-link field notes</title><meta name="description" content="How each page in the followed-link field notes is checked.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><p><a href="index.html"><strong>Followed-link field notes</strong></a></p><nav><a href="index.html">Home</a> <a href="profiles.html">Profiles</a> <a href="forums.html">Forums</a> <a href="hosted-posts.html">Hosted posts</a> <a href="bookmarks-directories.html">Bookmarks</a> <a href="method.html">Method</a></nav></header>
+<main>
+<h1>Method</h1>
+<p>A page enters these notes only if it passes four checks.</p>
+<ol>
+<li><strong>It loads.</strong> The page answers with status 200 and is not a redirect to a login, a parked domain or a
+generic home page.</li>
+<li><strong>It can be indexed.</strong> No robots meta tag with noindex, no X-Robots-Tag header with noindex, and the
+path is not blocked in the site's robots.txt.</li>
+<li><strong>The link is followed.</strong> The anchor to the target has no rel value of nofollow, ugc or sponsored, in
+the served HTML and again after rendering, because some sites add the attribute with JavaScript.</li>
+<li><strong>The link is real.</strong> It is an ordinary anchor element, not a link built by a script on click and not
+a redirect through a tracking service that is itself blocked.</li>
+</ol>
+<h2>What the checks do not say</h2>
+<p>Passing the checks says nothing about value. A followed link on a page that is never crawled passes nothing, and
+search engines discount whole families of pages, such as bookmark clones or URL echo scripts, regardless of the rel
+attribute. Treat the sections as a map of what exists, ordered roughly from most to least useful.</p>
+<h2>Re-checks</h2>
+<p>Pages are fetched again periodically. A page that fails any check is removed rather than marked, so everything
+listed passed at the last check.</p>
+</main>
+<footer>Last checked: December 2026. Each listed page was fetched and its link to the target checked for a rel attribute.</footer>
+</body></html>
